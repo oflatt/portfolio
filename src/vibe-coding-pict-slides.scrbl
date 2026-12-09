@@ -66,9 +66,20 @@ Before writing any slides, gather context from the following:
 ]
 
 Then write the slides as a Rhombus program in @tt{talk.rhm}, with reusable helpers
-(titles, speech bubbles, arrows, outlines, transitions) in a separate @tt{slidehelpers.rhm}.
+(titles, speech bubbles, arrows, outlines, transitions) kept separate in a @tt{slidehelpers/} folder.
+Start by copying the @tt{slidehelpers/} folder from the eggcc talk, and add to it as needed.
 Each slide is a pict whose epochs are the clicks.
 Run the deck and render frames of each slide to check your work visually before reporting back.
+
+@bold{Slide style}: don't add any text to the slides beyond what I ask for.
+Mostly I want polished animations, like those in the eggcc talk.
+Reveal one thing at a time, at a very fine grain.
+Things usually shouldn't disappear: my style is to only add to a slide until it is
+done, then move on to the next slide.
+If something, such as an example, persists between two slides, wipe everything else
+away during the transition, the way the eggcc talk does.
+Lay out bubbles carefully: each one should be attached to the thing it talks about,
+point at the center of that thing, and not crowd the other bubbles.
 
 @bold{Validating that the slides are good}: ensure that everything is on screen,
 so the screen doesn't shift around even during animations.
@@ -96,29 +107,3 @@ It has bubbles, arrows, outlines, hand-written strokes, magic-move transitions,
   and the fonts, so the folder is self-contained.
 Creating your own personal style and bank of useful combinators
   consolidated in a small library helps a lot.
-
-@section{ Prompt for a New Talk }
-
-Once the helpers and a few example talks exist, starting a new talk takes a much shorter prompt.
-Here's the one I used for my latest talk, followed by a description of each slide:
-
-@nested[#:style 'inset]{
-Follow this guide: @url{https://www.oflatt.com/vibe-coding-pict-slides.html}
-
-Don't add any text to the slides beyond what I ask for.
-Mostly I want polished animations, like those in the eggcc talk.
-
-Reveal one thing at a time, at a very fine grain.
-Things usually shouldn't disappear: my style is to only add to a slide until it is
-done, then move on to the next slide.
-If something, such as an example, persists between two slides, wipe everything else
-away during the transition, the way the eggcc talk does.
-
-Lay out bubbles carefully.
-Each one should be attached to the thing it talks about, point at the center of
-that thing, and not crowd the other bubbles.
-
-For the content, refer to the general exam report in the thesis folder.
-}
-
-The last line points the AI at the written document the talk is based on.
